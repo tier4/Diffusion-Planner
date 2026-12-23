@@ -19,7 +19,7 @@ dependencies = [
     "pytorch-lightning",
     "scipy",
     "timm",
-    "torch==2.11.0",
+    "torch==2.13.0",
     # Not imported here, but timm pulls it and its compiled operators must have been built
     # against the same torch. Declared so it can be pinned to the same index; a mismatch shows
     # up as `operator torchvision::nms does not exist` when timm is imported.
